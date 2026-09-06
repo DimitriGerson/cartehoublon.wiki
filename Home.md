@@ -1195,6 +1195,8 @@ git commit -m "message"
 git push
 git switch -c test/reorganisation
 git add -A ajoute tous les changements
+git pull
+git fetch --prune ou git fetch -p
 ```
 
 ### Python
