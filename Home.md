@@ -1194,6 +1194,7 @@ git diff --cached
 git commit -m "message"
 git push
 git switch -c test/reorganisation
+git add -A ajoute tous les changements
 ```
 
 ### Python
