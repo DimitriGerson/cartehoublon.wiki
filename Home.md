@@ -1193,6 +1193,7 @@ git add fichier
 git diff --cached
 git commit -m "message"
 git push
+git switch -c test/reorganisation
 ```
 
 ### Python
