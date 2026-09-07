@@ -21,7 +21,10 @@ tests/test_validations.py
 </code></pre><p>Dans notre environnement actuel, <code inline="">pytest</code> est installé et fonctionne avec :</p><pre><code class="language-bash">python3 -m pytest
 </code></pre><p>Cette forme est particulièrement fiable car elle utilise explicitement le Python appelé par <code inline="">python3</code>.</p><hr><h1>3. Lancer les tests</h1><p>Pour lancer tous les tests :</p><pre><code class="language-bash">python3 -m pytest
 </code></pre><p>Pour avoir plus de détails :</p><pre><code class="language-bash">python3 -m pytest -v
-</code></pre><p>Le <code inline="">-v</code> signifie <code inline="">verbose</code>.</p><p>Exemple :</p><pre><code class="language-text">tests/test_validations.py::test_verify_docs_valid_credentials PASSED
+</code></pre><p>Le <code inline="">-v</code> signifie <code inline="">verbose</code>.</p>
+<p>Pour avoir et les tests et la couverture :</p>
+<pre><code class="language-bash">python3 -m pytest -v --cov=app --cov-report=term-missing</code></pre>
+<p>Exemple :</p><pre><code class="language-text">tests/test_validations.py::test_verify_docs_valid_credentials PASSED
 </code></pre><p>Un test vert :</p><pre><code class="language-text">PASSED
 </code></pre><p>Un test qui échoue :</p><pre><code class="language-text">FAILED
 </code></pre><hr><h1>4. Exemple de test simple</h1><p>Un test pytest est généralement constitué de :</p><pre><code class="language-text">Préparer
