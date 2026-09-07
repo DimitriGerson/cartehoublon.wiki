@@ -1192,6 +1192,7 @@ git status
 git add fichier
 git diff --cached
 git commit -m "message"
+git commit -a -m "message" --pour ajouter les fichiers deja suivi
 git push
 git switch -c test/reorganisation
 git add -A ajoute tous les changements
