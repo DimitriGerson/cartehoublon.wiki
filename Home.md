@@ -1204,6 +1204,7 @@ git push origin mabranche (pour pousser pour la première fois une branche local
 git checkout main -- tests/ pour recuperer le dossier test sur sa branche depuis la main
 git fetch origin pour se connecter au dépot
 git branch -a pour voir les branch en local et sur le depot
+git switch --track nomdelabranch distante avec le origin
 ```
 
 ### Python
