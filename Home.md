@@ -1202,6 +1202,8 @@ git branch -d mabranche pour supprimer une branch local qui n existe plus en dis
 git branch -vv pour voir les branche en local et voir si elles sont liées à une branche distante.
 git push origin mabranche (pour pousser pour la première fois une branche local vers le depot github)
 git checkout main -- tests/ pour recuperer le dossier test sur sa branche depuis la main
+git fetch origin pour se connecter au dépot
+git branch -a pour voir les branch en local et sur le depot
 ```
 
 ### Python
