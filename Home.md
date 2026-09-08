@@ -1198,9 +1198,10 @@ git switch -c test/reorganisation
 git add -A ajoute tous les changements
 git pull
 git fetch --prune ou git fetch -p
-git branch -d mabranche pour supprimer une branch local qui n'existe plus en distant
+git branch -d mabranche pour supprimer une branch local qui n existe plus en distant
 git branch -vv pour voir les branche en local et voir si elles sont liées à une branche distante.
 git push origin mabranche (pour pousser pour la première fois une branche local vers le depot github)
+git checkout main -- tests/ pour recuperer le dossier test sur sa branche depuis la main
 ```
 
 ### Python
